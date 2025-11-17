@@ -1,0 +1,20 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Parking spots: allow all
+    match /parking_spots/{spot} {
+      allow read, write: if true;
+    }
+
+    // Landowners: allow all
+    match /landowners/{landowner} {
+      allow read, write: if true;
+    }
+
+    // Bookings: allow all
+    match /bookings/{booking} {
+      allow read, write: if true;
+    }
+  }
+}

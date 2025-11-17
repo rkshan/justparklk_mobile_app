@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verify Your JustPark.lk Account</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+            padding: 20px;
+            margin: 0;
+        }
+
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            background-color: #667eea;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .logo h1 {
+            color: #ffffff;
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .logo p {
+            color: #ffffff;
+            font-size: 16px;
+        }
+
+        .content {
+            padding: 50px 40px;
+        }
+
+        .welcome-badge {
+            display: inline-block;
+            background-color: #ff6b6b;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        .content h2 {
+            font-size: 28px;
+            font-weight: bold;
+            color: #2d3748;
+            margin-bottom: 20px;
+        }
+
+        .highlight {
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        .content p {
+            font-size: 16px;
+            color: #4a5568;
+            margin-bottom: 25px;
+        }
+
+        .cta-container {
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: #667eea;
+            color: #ffffff;
+            padding: 18px 40px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .features {
+            background-color: #f8fafc;
+            border-radius: 10px;
+            padding: 30px;
+            margin: 30px 0;
+        }
+
+        .features h3 {
+            color: #2d3748;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .feature-grid {
+            display: table;
+            width: 100%;
+            margin-top: 20px;
+        }
+
+        .feature-item {
+            display: table-cell;
+            text-align: center;
+            padding: 15px;
+            width: 25%;
+        }
+
+        .feature-icon {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .feature-text {
+            font-size: 14px;
+            color: #4a5568;
+            font-weight: bold;
+        }
+
+        .info-box {
+            background-color: #ffeaa7;
+            border-radius: 10px;
+            padding: 25px;
+            margin: 25px 0;
+            border-left: 5px solid #fdcb6e;
+        }
+
+        .info-box p {
+            margin: 0;
+            color: #2d3748;
+            font-weight: bold;
+        }
+
+        .backup-link {
+            background-color: #f8fafc;
+            border: 2px dashed #cbd5e0;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 25px 0;
+            text-align: center;
+        }
+
+        .backup-link p {
+            font-size: 14px;
+            color: #4a5568;
+            margin-bottom: 10px;
+        }
+
+        .backup-link a {
+            color: #667eea;
+            word-break: break-all;
+            font-size: 12px;
+        }
+
+        .footer {
+            background-color: #2d3748;
+            color: #a0aec0;
+            padding: 30px 40px;
+            text-align: center;
+        }
+
+        .footer p {
+            font-size: 14px;
+            margin: 5px 0;
+        }
+
+        .social-links {
+            margin: 20px 0;
+        }
+
+        .social-links a {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background-color: #4a5568;
+            border-radius: 50%;
+            margin: 0 10px;
+            line-height: 40px;
+            color: #ffffff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <!-- Header -->
+        <div class="header">
+            <div class="logo">
+                <h1>🅿️ JustPark.lk</h1>
+                <p>Your Smart Parking Solution</p>
+            </div>
+        </div>
+
+        <!-- Content -->
+        <div class="content">
+            <div class="welcome-badge">🎉 Welcome aboard!</div>
+
+            <h2>Welcome to <span class="highlight">JustPark.lk</span>, {{USER_NAME}}!</h2>
+
+            <p>Thank you for joining our community! We're excited to help you find and manage parking spaces effortlessly across Sri Lanka.</p>
+
+            <p>To complete your registration and unlock access to your personalized dashboard, please verify your email address by clicking the button below:</p>
+
+            <div class="cta-container">
+                <a href="{{VERIFICATION_URL}}" class="cta-button">
+                    ✨ Verify Email & Access Dashboard
+                </a>
+            </div>
+
+            <div class="features">
+                <h3>🚀 What's waiting for you:</h3>
+                <div class="feature-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon">🔍</div>
+                        <div class="feature-text">Find Parking</div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">📱</div>
+                        <div class="feature-text">Real-time Updates</div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">💳</div>
+                        <div class="feature-text">Easy Payments</div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">⭐</div>
+                        <div class="feature-text">Premium Experience</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <p><strong>⚡ Quick Note:</strong> This verification link will expire in 24 hours for your security. After verification, you'll be automatically logged in and redirected to your dashboard!</p>
+            </div>
+
+            <div class="backup-link">
+                <p><strong>Button not working?</strong> Copy and paste this link into your browser:</p>
+                <a href="{{VERIFICATION_URL}}">{{VERIFICATION_URL}}</a>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <div class="social-links">
+                <a href="#" title="Facebook">📘</a>
+                <a href="#" title="Twitter">🐦</a>
+                <a href="#" title="Instagram">📷</a>
+                <a href="#" title="LinkedIn">💼</a>
+            </div>
+
+            <p><strong>JustPark.lk</strong> - Making parking simple and smart</p>
+            <p>Colombo, Sri Lanka | support@justpark.lk</p>
+            <p style="font-size: 12px; margin-top: 15px; color: #718096;">
+                If you didn't create an account with JustPark.lk, please ignore this email.
+                <br>This email was sent to {{USER_EMAIL}}
+            </p>
+        </div>
+    </div>
+</body>
+</html>
